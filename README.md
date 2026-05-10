@@ -220,4 +220,4 @@
 - ทีนี้เลยก้าว แล้วไปไม่ได้ไกล จารใช้โมเดลถุงยางอนามัย [TangBadVoice - จารไม่ฟัง](https://youtu.be/6gfwCx7cT_I?t=58&end=61)
 - อนามัยไกลบ้านเหลือเกิน [หมออนามัย - ปอยฝ้าย มาลัยพร](https://youtu.be/JDRZqLbmGUs?t=70)
 - (ใกล้)เกินกว่าที่จะพูดคำใดๆออกไป มันใกล้เกินกว่าจะมองเห็นใคร [ใกล้ - Scrubb](https://youtu.be/Gd5LQif8gYM?t=30&end=42)
-<!--%%% APPEND_ON_MERGE %%%-->
+<!--%%% APPEND_ON_MERGE %%%-->a
